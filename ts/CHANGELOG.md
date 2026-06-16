@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.0-alpha.36](https://github.com/akash-network/chain-sdk/compare/ts/v1.0.0-alpha.35...ts/v1.0.0-alpha.36) (2026-06-16)
+
+
+### Features
+
+* add confidential compute support to SDL ([#312](https://github.com/akash-network/chain-sdk/issues/312)) ([0c10031](https://github.com/akash-network/chain-sdk/commit/0c10031da815727ece37e30e68d4440290c14a03))
+
 ## [1.0.0-alpha.35](https://github.com/akash-network/chain-sdk/compare/ts/v1.0.0-alpha.34...ts/v1.0.0-alpha.35) (2026-06-12)
 
 
